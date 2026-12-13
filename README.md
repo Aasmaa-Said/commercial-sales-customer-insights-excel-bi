@@ -119,7 +119,8 @@ Transactional order files residing in `C:\Data AN. SIS\Orders-20261114T113209Z-1
 ## 4. Stage 2: Semantic Modeling & Star Schema Design (Power Pivot)
 
 In the **Power Pivot** model, data is organized into a clean **Star Schema** centered on the `Orders` fact table surrounded by descriptive dimension tables:
-
+<img width="1524" height="1252" alt="image" src="https://github.com/user-attachments/assets/2f3285e1-ae23-45e9-a87a-dea2be1ec206" />
+ 
 | Table Name | Role in Model | Key Columns & Attributes | Measures / Hierarchies | Relationship to Fact (`Orders`) |
 | :--- | :--- | :--- | :--- | :--- |
 | **`Orders`** | Fact Table | `orderID`, `CustomerID`, `ProductID`, `Quantity`, `新的日期`, `新的日期 (Month Index)`, `新的日期 (Month)` | `[Total Quantity]`, `[Total Sales]`, `[Total Customers]`, `[Total Orders]` | Central fact table receiving filter context |
@@ -198,6 +199,7 @@ A granular customer Pivot Table tracks individual customer performance across `C
 ## 6. Stage 4: Executive Dashboard Design & Interactive Controls
 
 The **Commercial Sales & Customer Insights Dashboard** brings all layers together into a single executive canvas designed for rapid visual scanning and dynamic slicing:
+<img width="1024" height="453" alt="image" src="https://github.com/user-attachments/assets/77e4488a-46c2-4b52-80d0-13358681167c" />
 
 * **Top KPI Banner:** Highlights **Total Sales: `$101,146,137`**, **Total Quantity: `108,120`**, **Total Customers: `300`**, and **Total Orders: `19,594`** alongside visual icons for quick executive takeaway.
 * **Regional Distribution Visuals:**
