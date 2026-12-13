@@ -138,6 +138,7 @@ In the **Power Pivot** model, data is organized into a clean **Star Schema** cen
 ## 5. Stage 3: Multi-Dimensional Analytical Layer (Pivot Tables)
 
 Six dedicated Pivot Tables were constructed on top of the Power Pivot model to validate numbers, inspect granular rankings, and feed the visual layer:
+<img width="1000" height="982" alt="image" src="https://github.com/user-attachments/assets/d47c1a65-4f48-460f-aad5-8e3a6bba2dea" />
 
 ### 5.1 Regional Quantity Sold (`Total Quantity` by `Region`)
 * **Mansoura:** `22,439` units
